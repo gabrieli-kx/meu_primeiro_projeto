@@ -71,7 +71,7 @@ p {
 /* Estilo para o texto em negrito */
 strong {
     font-weight: bold;
-    color: #1b4332; 
+    color: #000000; 
 }
 
 /* Rodapé */
@@ -80,7 +80,7 @@ footer {
     margin-top: 50px;
     font-size: 0.9em;
     text-align: center;
-    color: #52b788; 
+    color: #038d4d; 
 }
 
 /* Responsividade */
@@ -282,3 +282,8 @@ img{
     }
   }
   
+  .menu a.ativo {
+  background-color: white;
+  color: #008037;
+  border-radius: 5px;
+}
