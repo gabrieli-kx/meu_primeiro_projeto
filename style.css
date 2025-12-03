@@ -6,63 +6,79 @@
 
 /* Corpo da página */
 body {
-    font-family: 'Georgia', serif;
-    background-color: #d8f3dc; /* verde pastel muito claro */
-    color: #355834; 
-    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #d8f3dc 0%, #a8e6c9 100%);
+    color: #2d5a3d; 
     line-height: 1.6;
-    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Cabeçalho */
 .cabecalho {
-    background-color: #95d5b2; /* verde pastel médio */
-    padding: 20px;
+    background: linear-gradient(135deg, #2d6a4f 0%, #40916c 100%);
+    padding: 30px 20px;
     text-align: center;
-    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(45, 106, 79, 0.3);
 }
 
 .cabecalho h1 {
     color: #ffffff;
     font-size: 2.5em;
     text-transform: uppercase;
-    letter-spacing: 2px;
-    text-align: center;
+    letter-spacing: 3px;
+    font-weight: 700;
 }
 
 /* Menu de navegação */
 .menu {
-    text-align: center;
-    margin-bottom: 30px;
-    text-align: center;
+    background: linear-gradient(90deg, #40916c 0%, #52b788 100%);
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
 }
 
 .menu a {
     text-decoration: none;
-    color: #355834;
-    margin: 0 15px;
-    font-size: 1.2em;
-    font-weight: bold;
+    color: #ffffff;
+    font-size: 1.05em;
+    font-weight: 600;
     text-transform: uppercase;
-    transition: color 0.3s ease;
-    text-align: center;
+    transition: all 0.3s ease;
+    padding: 8px 15px;
+    border-radius: 5px;
+    letter-spacing: 0.5px;
 }
 
 .menu a:hover {
-    color: #b7e4c7; 
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.menu a.ativo {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-bottom: 3px solid #ffffff;
 }
 
 /* Estilo para as seções principais */
 h2 {
-    font-size: 1.8em;
-    color: #74c69d; 
+    font-size: 2em;
+    color: #2d6a4f; 
     margin-bottom: 15px;
-    font-family: 'Georgia', serif;
+    font-weight: 700;
 }
 
 p {
     font-size: 1.1em;
-    color: #355834; 
+    color: #2d5a3d; 
     margin-bottom: 20px;
     line-height: 1.8;
     text-align: center;
@@ -70,230 +86,176 @@ p {
 
 /* Estilo para o texto em negrito */
 strong {
-    font-weight: bold;
-    color: #000000; 
+    font-weight: 600;
+    color: #2d6a4f;
 }
 
 /* Rodapé */
 footer {
+    background: linear-gradient(135deg, #2d6a4f 0%, #40916c 100%);
+    color: #ffffff;
     text-align: center;
-    margin-top: 50px;
-    font-size: 0.9em;
-    text-align: center;
-    color: #038d4d; 
+    padding: 25px 20px;
+    margin-top: auto;
+    box-shadow: 0 -2px 8px rgba(45, 106, 79, 0.2);
+    font-size: 0.95rem;
+}
+
+footer p {
+    color: #ffffff;
+}
+
+footer strong {
+    color: #d5ffd5;
+    font-weight: 700;
 }
 
 /* Responsividade */
 @media (max-width: 768px) {
     .cabecalho h1 {
         font-size: 2em;
-        text-align: center;
+    }
+
+    .menu ul {
+        gap: 15px;
     }
 
     .menu a {
-        font-size: 1em;
-        margin: 0 10px;
+        font-size: 0.95em;
+        padding: 6px 12px;
     }
 
     h2 {
         font-size: 1.6em;
     }
+
+    p {
+        font-size: 1em;
+    }
+
+    .container-intro {
+        padding: 20px;
+    }
+
+    .cont_sobre,
+    .conteudo-curiosidade {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cabecalho h1 {
+        font-size: 1.6em;
+        letter-spacing: 1px;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .menu a {
+        display: inline-block;
+        width: auto;
+    }
+
+    h2 {
+        font-size: 1.4em;
+    }
+
+    body {
+        padding: 10px;
+    }
+
+    .conteudo-inicio {
+        margin: 20px auto;
+    }
 }
 
 a {
     text-decoration: none;
-    color: #355834;
-    margin: 0 15px;
-    font-size: 1.2em;
-    font-weight: bold;
-    text-transform: uppercase;
-    transition: color 0.3s ease;
+    color: #2d6a4f;
 }
 
-.conteudo-inicio{
-    max-width: 800px;   
+.conteudo-inicio {
+    flex: 1;
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.container-intro {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(45, 106, 79, 0.1);
+    margin-bottom: 30px;
+}
+
+.cont_sobre {
+    max-width: 850px;   
     text-align: justify;
-    margin: auto;
-    font-size: 78%;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(45, 106, 79, 0.1);
 }
 
-.cont_sobre{
-    max-width: 800px;   
+.conteudo-curiosidade {
+    max-width: 950px;   
     text-align: justify;
-    margin: auto;
-    font-size: 78%;
-    padding: auto;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(45, 106, 79, 0.1);
 }
 
-.conteudo-curiosidade{
-    max-width: 1000px;   
+.conteudo-curiosidade h1 {
+    text-align: center;
+    color: #2d6a4f;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.conteudo-curiosidade p {
     text-align: justify;
-    margin: auto;
-    font-size: 18px;
-    padding: 20px;
- 
-    
+    color: #2d5a3d;
 }
 
-
-.conteudo-curiosidade h1{
-  text-align: center;
-    
-}
-
-
-.conteudo-curiosidade p{
-    text-align: justify;
-      
-  }
-
-
-.conteudo-inicio p{
+.conteudo-inicio p {
     text-align: center;
 }
 
-img{
+img {
     width: 100%;
-    max-width: 600px;
+    max-width: 700px;
     height: auto;
     display: block;
     margin: 20px auto;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(45, 106, 79, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.imgcuriosidade{
+img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(45, 106, 79, 0.3);
+}
+
+.imgcuriosidade {
     width: 100%;
     max-width: 500px;
     height: auto;
     display: block;
     margin: 20px auto;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-/*contato*/
-/* ======== ESTILOS GLOBAIS ======== */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Arial", sans-serif;
-  }
-  
-  body {
-    background-color: #f4f4f4;
-    color: #222;
-    line-height: 1.6;
-  }
-  
-  /* ======== CABEÇALHO ======== */
-  .cabecalho {
-    background: #008037;
-    color: white;
-    padding: 25px;
-    text-align: center;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-  }
-  
-  .cabecalho h1 {
-    font-size: 2.2rem;
-    letter-spacing: 1px;
-  }
-  
-  /* ======== MENU ======== */
-  .menu {
-    background: #00a84a;
-    padding: 10px 0;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-  }
-  
-  .menu ul {
-    list-style: none;
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-  }
-  
-  .menu a {
-    color: white;
-    text-decoration: none;
-    font-size: 1.1rem;
-    font-weight: bold;
-    padding: 6px 10px;
-    transition: 0.3s;
-  }
-  
-  .menu a:hover {
-    background: white;
-    color: #008037;
-    border-radius: 5px;
-  }
-  
-
-  main.conteudo-inicio {
-    max-width: 900px;
-    margin: 40px auto;
-    text-align: center;
-    padding: 0 20px;
-  }
-  
-  main h2 {
-    font-size: 2rem;
-    margin-bottom: 15px;
-    color: #008037;
-  }
-  
-  main p {
-    font-size: 1.1rem;
-    margin-bottom: 30px;
-  }
-  
-
-  .imagem-principal {
-    width: 100%;
-    max-width: 750px;
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    transition: 0.3s;
-  }
-  
-  .imagem-principal:hover {
+    box-shadow: 0 6px 20px rgba(45, 106, 79, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.imgcuriosidade:hover {
     transform: scale(1.02);
-  }
-  
-
-  footer {
-    margin-top: 40px;
-
-    color: white;
-    text-align: center;
-    padding: 15px;
-    font-size: 0.95rem;
-    box-shadow: 0 -2px 5px rgba(0,0,0,0.2);
-  }
-  
-  footer strong {
-    color: #d5ffd5;
-  }
-  
-  /* ======== RESPONSIVIDADE ======== */
-  @media (max-width: 600px) {
-    .menu ul {
-      flex-direction: column;
-      gap: 10px;
-    }
-  
-    main h2 {
-      font-size: 1.6rem;
-    }
-  
-    main p {
-      font-size: 1rem;
-    }
-  }
-  
-  .menu a.ativo {
-  background-color: white;
-  color: #008037;
-  border-radius: 5px;
 }
